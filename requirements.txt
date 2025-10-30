@@ -1,0 +1,7 @@
+pandas
+numpy
+ccxt
+pydantic
+python-dotenv
+matplotlib
+pytest
